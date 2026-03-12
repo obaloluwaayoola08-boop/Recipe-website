@@ -1,0 +1,60 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.recipe-card{
+  width: 300px;
+  border: 1px solid black;
+  padding: 10px;
+  margin: 10px;
+}
+.recipe-wrapper{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; 
+  flex-direction: column;
+  gap: 20px;
+ 
+}
+.recipe-card img{
+  width: 100%;
+  height: auto;
+}
+.recipe-content{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width:300px;
+}
+.product-wrapper{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; 
+  gap: 20px;
+}
+.recipe-name{
+  font-size: 20px;
+  font-weight: bold;
+  color:  rgb(247, 163, 8);
+}
+.recipe-ingre{
+  font-size: 14px;
+  font-weight: lighter;
+  margin-top: 10px;
+}
+.recipe-instructions{
+  font-size: 14px;
+  font-weight: lighter;
+  margin-top: 10px;
+}
+.recipe-time{
+  font-size: 14px;
+  font-weight: lighter;
+  margin-top: 10px;
+}
+.recipe-rating{
+  font-size: 14px;
+  font-weight: lighter;
+  margin-top: 10px;
+}

@@ -1,0 +1,33 @@
+.search-wrapper{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+.discover{
+    font-size: 35px;
+    font-weight: bold;
+}
+.right-part h5{
+    font-size: 18px;
+    font-weight: lighter;
+    margin-bottom: 10px;
+    color: #7F7E7D;
+}
+.search-btn{
+    background-color: rgb(247, 163, 8);
+    padding: 15px 35px;
+    color: white;
+    border-radius: 20px;
+    border: 5px;
+    cursor: pointer;
+}
+.search-btn:hover{
+    background-color: rgb(247, 163, 8);
+    padding: 15px 35px;
+    color: white;
+    border-radius: 20px;
+    border: 5px;
+    cursor: pointer;
+    opacity: 0.8;
+}

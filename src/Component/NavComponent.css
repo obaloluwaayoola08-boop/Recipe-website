@@ -1,0 +1,27 @@
+.nav-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+.nav-logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+.nav-socials{
+    display: flex;
+    gap: 10px;
+}
